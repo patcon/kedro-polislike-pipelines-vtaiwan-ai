@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       DO_NOT_TRACK: true
-      KEDRO_POLIS_URL: https://pol.is/report/r29kkytnipymd3exbynkd
+      KEDRO_POLIS_URL: https://polis.tw/report/r3dvith8ntmwywyf4nctc
     steps:
       - name: Fetch the repository
         uses: actions/checkout@v4
